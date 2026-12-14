@@ -1,3 +1,4 @@
 {
-	  "server_url": "https://prag-500.com"
+	  "server_url": "https://prag-500.com",
+	  "server_apiurl": "https://api.prag-500.com"
 }
